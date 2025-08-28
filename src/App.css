@@ -1,0 +1,144 @@
+/* Amazon/Harmony App Styles */
+
+body {
+  margin: 0;
+  font-family: "Amazon Ember", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #F7F8FA;
+}
+
+.App {
+  text-align: center;
+}
+
+/* Custom scrollbar for better UX */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* Loading animations */
+@keyframes pulse {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.loading {
+  animation: pulse 2s infinite;
+}
+
+/* Custom card hover effects */
+.MuiCard-root {
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out !important;
+}
+
+.MuiCard-root:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Amazon orange accent */
+.amazon-orange {
+  color: #FF9900 !important;
+}
+
+.amazon-blue {
+  color: #232F3E !important;
+}
+
+/* Form styling improvements */
+.MuiTextField-root {
+  margin-bottom: 16px !important;
+}
+
+/* Table styling */
+.MuiTableHead-root {
+  background-color: #F7F8FA !important;
+}
+
+.MuiTableHead-root .MuiTableCell-root {
+  font-weight: 600 !important;
+  color: #232F3E !important;
+}
+
+/* Button styling */
+.MuiButton-contained {
+  background-color: #FF9900 !important;
+  color: white !important;
+}
+
+.MuiButton-contained:hover {
+  background-color: #E47911 !important;
+}
+
+.MuiButton-outlined {
+  border-color: #FF9900 !important;
+  color: #FF9900 !important;
+}
+
+.MuiButton-outlined:hover {
+  background-color: rgba(255, 153, 0, 0.04) !important;
+}
+
+/* Chip styling */
+.MuiChip-colorPrimary {
+  background-color: #FF9900 !important;
+  color: white !important;
+}
+
+/* Navigation styling */
+.MuiAppBar-root {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .MuiContainer-root {
+    padding: 8px !important;
+  }
+  
+  .MuiCard-root {
+    margin-bottom: 16px !important;
+  }
+  
+  .MuiTypography-h4 {
+    font-size: 1.5rem !important;
+  }
+  
+  .MuiTypography-h6 {
+    font-size: 1.1rem !important;
+  }
+}
+
+/* Print styles */
+@media print {
+  .MuiAppBar-root,
+  .MuiButton-root {
+    display: none !important;
+  }
+  
+  .MuiCard-root {
+    box-shadow: none !important;
+    border: 1px solid #ddd !important;
+  }
+}

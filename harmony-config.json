@@ -1,0 +1,20 @@
+{
+  "name": "wfs-node-predictor",
+  "version": "1.0.0",
+  "description": "WFS Node Predictor - Workforce Staffing Node Assignment Tool",
+  "type": "web-application",
+  "runtime": {
+    "frontend": {
+      "type": "react",
+      "buildCommand": "npm run build-harmony-app",
+      "outputDirectory": "build",
+      "port": 3000
+    },
+    "backend": {
+      "type": "python-flask",
+      "entrypoint": "backend/real_app.py",
+      "requirements": "backend/requirements.txt",
+      "port": 5002
+    }
+  }
+}
